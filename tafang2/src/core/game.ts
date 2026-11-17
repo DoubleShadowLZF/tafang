@@ -96,10 +96,13 @@ export function tick(state: GameState, dt: number): void {
 
   // 波次推进
   const lv = getLevelConfig(state.levelId);
-  if (isWaveDone(state) && state.waveIndex < lv.waves.length - 1) {
-    state.waveIndex += 1;
-    loadWave(state, getWaveConfig(lv.waves[state.waveIndex]));
+  if (isWaveDone(state)) {
+    if (state.waveIndex < lv.waves.length - 1) {
+      state.waveIndex += 1;
+      loadWave(state, getWaveConfig(lv.waves[state.waveIndex]));
+    } else if (state.waveIndex === lv.waves.length - 1) {
+      state.waveIndex += 1; // 最后波清完,越过末尾,触发判胜
+    }
   }
-
   checkWinLose(state, lv.waves.length);
 }

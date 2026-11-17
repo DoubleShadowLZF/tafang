@@ -40,4 +40,14 @@ describe('game', () => {
     g.enemies = [];
     expect(isWaveDone(g)).toBe(true);
   });
+
+  it('wins after the last wave is cleared', () => {
+    const g = createGame('lv1');
+    startCombat(g);
+    g.waveIndex = 5; // lv1 共 6 波,下标 0..5
+    g.pendingSpawns = [];
+    g.enemies = [];
+    tick(g, 0.1);
+    expect(g.phase).toBe('won');
+  });
 });
