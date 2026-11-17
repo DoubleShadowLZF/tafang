@@ -9,7 +9,9 @@ const PAL: Palette = {
 };
 
 export class Renderer {
-  constructor(readonly ctx: CanvasRenderingContext2D) {}
+  constructor(readonly ctx: CanvasRenderingContext2D) {
+    this.ctx.imageSmoothingEnabled = false;
+  }
 
   clear(): void {
     this.ctx.fillStyle = '#1a2b1a';
