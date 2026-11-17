@@ -1,0 +1,35 @@
+[
+  { "id": "lv1w1", "spawns": [ { "enemyTypeId": "grunt", "count": 5, "interval": 1.2 } ] },
+  { "id": "lv1w2", "spawns": [ { "enemyTypeId": "grunt", "count": 8, "interval": 1.0 } ] },
+  { "id": "lv1w3", "spawns": [ { "enemyTypeId": "runner", "count": 6, "interval": 0.8 } ] },
+  { "id": "lv1w4", "spawns": [ { "enemyTypeId": "grunt", "count": 6, "interval": 0.9 }, { "enemyTypeId": "tank", "count": 2, "interval": 1.5 } ] },
+  { "id": "lv1w5", "spawns": [ { "enemyTypeId": "runner", "count": 8, "interval": 0.6 } ] },
+  { "id": "lv1w6", "spawns": [ { "enemyTypeId": "tank", "count": 4, "interval": 1.2 }, { "enemyTypeId": "flyer", "count": 3, "interval": 0.8 } ] },
+
+  { "id": "lv2w1", "spawns": [ { "enemyTypeId": "grunt", "count": 8, "interval": 1.0 } ] },
+  { "id": "lv2w2", "spawns": [ { "enemyTypeId": "runner", "count": 8, "interval": 0.7 } ] },
+  { "id": "lv2w3", "spawns": [ { "enemyTypeId": "tank", "count": 3, "interval": 1.5 }, { "enemyTypeId": "grunt", "count": 5, "interval": 0.9 } ] },
+  { "id": "lv2w4", "spawns": [ { "enemyTypeId": "flyer", "count": 6, "interval": 0.7 } ] },
+  { "id": "lv2w5", "spawns": [ { "enemyTypeId": "tank", "count": 5, "interval": 1.0 } ] },
+  { "id": "lv2w6", "spawns": [ { "enemyTypeId": "runner", "count": 10, "interval": 0.5 } ] },
+  { "id": "lv2w7", "spawns": [ { "enemyTypeId": "tank", "count": 4, "interval": 1.2 }, { "enemyTypeId": "flyer", "count": 5, "interval": 0.7 } ] },
+
+  { "id": "lv3w1", "spawns": [ { "enemyTypeId": "grunt", "count": 10, "interval": 0.9 } ] },
+  { "id": "lv3w2", "spawns": [ { "enemyTypeId": "runner", "count": 10, "interval": 0.6 } ] },
+  { "id": "lv3w3", "spawns": [ { "enemyTypeId": "tank", "count": 4, "interval": 1.3 } ] },
+  { "id": "lv3w4", "spawns": [ { "enemyTypeId": "flyer", "count": 8, "interval": 0.6 } ] },
+  { "id": "lv3w5", "spawns": [ { "enemyTypeId": "tank", "count": 6, "interval": 0.9 } ] },
+  { "id": "lv3w6", "spawns": [ { "enemyTypeId": "runner", "count": 12, "interval": 0.5 }, { "enemyTypeId": "flyer", "count": 6, "interval": 0.6 } ] },
+  { "id": "lv3w7", "spawns": [ { "enemyTypeId": "tank", "count": 8, "interval": 0.8 } ] },
+  { "id": "lv3w8", "spawns": [ { "enemyTypeId": "flyer", "count": 10, "interval": 0.5 }, { "enemyTypeId": "tank", "count": 4, "interval": 1.0 } ] },
+
+  { "id": "lv4w1", "spawns": [ { "enemyTypeId": "grunt", "count": 12, "interval": 0.8 } ] },
+  { "id": "lv4w2", "spawns": [ { "enemyTypeId": "runner", "count": 12, "interval": 0.5 } ] },
+  { "id": "lv4w3", "spawns": [ { "enemyTypeId": "tank", "count": 5, "interval": 1.2 } ] },
+  { "id": "lv4w4", "spawns": [ { "enemyTypeId": "flyer", "count": 10, "interval": 0.5 } ] },
+  { "id": "lv4w5", "spawns": [ { "enemyTypeId": "tank", "count": 8, "interval": 0.8 } ] },
+  { "id": "lv4w6", "spawns": [ { "enemyTypeId": "runner", "count": 15, "interval": 0.4 }, { "enemyTypeId": "flyer", "count": 8, "interval": 0.5 } ] },
+  { "id": "lv4w7", "spawns": [ { "enemyTypeId": "tank", "count": 10, "interval": 0.7 } ] },
+  { "id": "lv4w8", "spawns": [ { "enemyTypeId": "flyer", "count": 12, "interval": 0.4 } ] },
+  { "id": "lv4w9", "spawns": [ { "enemyTypeId": "boss", "count": 1, "interval": 3 }, { "enemyTypeId": "tank", "count": 6, "interval": 0.8 } ] }
+]

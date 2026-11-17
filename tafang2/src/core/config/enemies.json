@@ -1,0 +1,7 @@
+[
+  { "id": "grunt",  "name": "小怪",   "hp": 40,  "speed": 60,  "reward": 10,  "flying": false },
+  { "id": "runner", "name": "快速怪", "hp": 25,  "speed": 110, "reward": 12,  "flying": false },
+  { "id": "tank",   "name": "重甲",   "hp": 120, "speed": 35,  "reward": 25,  "flying": false },
+  { "id": "flyer",  "name": "飞行怪", "hp": 50,  "speed": 90,  "reward": 18,  "flying": true },
+  { "id": "boss",   "name": "Boss",  "hp": 600, "speed": 25,  "reward": 100, "flying": false }
+]

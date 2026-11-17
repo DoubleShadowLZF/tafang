@@ -1,0 +1,6 @@
+[
+  { "id": "arrow",  "name": "箭塔", "cost": 50,  "damage": 10, "range": 120, "fireRate": 1.5, "projectileSpeed": 300, "targetStrategy": "nearest" },
+  { "id": "cannon", "name": "炮塔", "cost": 100, "damage": 25, "range": 100, "fireRate": 0.6, "projectileSpeed": 220, "targetStrategy": "nearest", "splash": 50 },
+  { "id": "frost",  "name": "冰塔", "cost": 80,  "damage": 5,  "range": 110, "fireRate": 1.0, "projectileSpeed": 260, "targetStrategy": "nearest", "slow": { "factor": 0.5, "duration": 2 } },
+  { "id": "tesla",  "name": "雷塔", "cost": 120, "damage": 18, "range": 90,  "fireRate": 0.8, "projectileSpeed": 400, "targetStrategy": "nearest", "chain": 2 }
+]
