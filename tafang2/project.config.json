@@ -1,0 +1,8 @@
+{
+  "appid": "touristappid",
+  "compileType": "game",
+  "libVersion": "latest",
+  "projectname": "tafang2",
+  "setting": { "es6": true, "minified": false },
+  "condition": {}
+}
