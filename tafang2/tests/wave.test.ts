@@ -18,6 +18,14 @@ describe('wave', () => {
     expect(s.pendingSpawns[1].at).toBe(1);
   });
 
+  it('loadWave offsets spawn times by current state.time (cross-wave)', () => {
+    const s = state();
+    s.time = 10;
+    loadWave(s, wave);
+    expect(s.pendingSpawns[0].at).toBe(10);
+    expect(s.pendingSpawns[1].at).toBe(11);
+  });
+
   it('updateSpawning spawns due enemies at path start', () => {
     const s = state();
     loadWave(s, wave);

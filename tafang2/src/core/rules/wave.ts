@@ -8,7 +8,7 @@ export function loadWave(state: GameState, wave: WaveConfig): void {
   state.pendingSpawns = [];
   for (const s of wave.spawns) {
     for (let i = 0; i < s.count; i++) {
-      state.pendingSpawns.push({ id: nextId('spawn'), enemyTypeId: s.enemyTypeId, at: i * s.interval });
+      state.pendingSpawns.push({ id: nextId('spawn'), enemyTypeId: s.enemyTypeId, at: state.time + i * s.interval });
     }
   }
 }

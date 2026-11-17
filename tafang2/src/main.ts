@@ -3,7 +3,7 @@ import { createMainCanvas } from './platform/canvas';
 import { loadUnlocked, saveUnlocked } from './platform/storage';
 import { initLifecycle } from './platform/lifecycle';
 
-const { ctx } = createMainCanvas();
+const { ctx, scaleX, scaleY } = createMainCanvas();
 const app = new App(ctx, loadUnlocked());
 
 let paused = false;
@@ -27,12 +27,12 @@ if (typeof wx !== 'undefined') {
   (wx as unknown as { onTouchStart(cb: (e: { touches: { clientX: number; clientY: number }[] }) => void): void }).onTouchStart((e: { touches: { clientX: number; clientY: number }[] }) => {
     const t = e.touches[0];
     if (!t) return;
-    const r = app.onTap(t.clientX, t.clientY);
+    const r = app.onTap(t.clientX / scaleX, t.clientY / scaleY);
     if (r) saveUnlocked(r.unlocked);
   });
 } else {
   document.addEventListener('pointerdown', (e) => {
-    const r = app.onTap(e.clientX, e.clientY);
+    const r = app.onTap(e.clientX / scaleX, e.clientY / scaleY);
     if (r) saveUnlocked(r.unlocked);
   });
 }
