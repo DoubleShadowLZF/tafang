@@ -1,0 +1,6 @@
+# 运行时产物：dual-mem 本地存储（SQLite/Chroma/Kuzu）与 Python 缓存
+data/
+__pycache__/
+
+# 含真实密钥的本地配置，不要提交 git
+config.yaml

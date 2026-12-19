@@ -1,0 +1,27 @@
+# dual-mem 配置模板。复制到 ~/.dual-mem/config.yaml 后填密钥。
+# 优先级：显式参数 > DUAL_MEM_* 环境变量 > 本 YAML > preset > 默认值。
+# 更推荐把三个密钥只放在环境变量里，YAML 里留空：
+#   DUAL_MEM_JEV_API_KEY / DUAL_MEM_LLM_API_KEY / DUAL_MEM_EMBED_API_KEY
+
+mode: system1          # system1 = L0/L1/L2；dual = 额外开启 L3 digest
+storage_dir: ./.dual_mem_v4
+preset: default        # default | high_recall
+
+# —— System One 决策服务（关系裁决）——
+# 阿里云百炼「决策模型」实现了 TypeSafe System One 协议，可替换官方 Jev。
+# 端点 = https://{业务空间ID}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/systemone
+# 注意：decision-model-preview 已于 2026-12-14 下线，请用稳定版 decision-model。
+jev_api_key: ""
+jev_endpoint: https://ws-brebs4c4kz26oi00.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/systemone
+jev_model: decision-model
+
+# —— 生成模型（抽取候选、System 2 归纳）——
+llm_api_key: ""
+llm_base_url: https://api.deepseek.com
+llm_model: deepseek-chat      # DeepSeek V3；推理模型用 deepseek-reasoner
+
+# —— 向量（索引 + 检索）——
+embed_api_key: ""                    # 阿里云百炼 DashScope 的 API Key（sk- 开头）
+embed_base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+embed_model: text-embedding-v3       # 或 text-embedding-v4（2048 维）
+embed_dim: 1024                      # text-embedding-v3 = 1024 维；v4 = 2048
